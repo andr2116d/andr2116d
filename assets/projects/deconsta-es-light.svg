@@ -72,12 +72,12 @@
 <g><rect x="287.4" y="290" width="50" height="28" rx="14" fill="#0e7490" fill-opacity=".1" stroke="#0e7490" stroke-opacity=".45"/><text x="312" y="309" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#0e7490">HCL</text></g>
 <rect x="28" y="334" width="544" height="8" rx="4" fill="#a9c9d6"/>
 <g clip-path="url(#bar)">
-<rect x="28.0" y="334" width="320.1" height="8" fill="#3572A5"/>
-<rect x="347.6" y="334" width="137.1" height="8" fill="#41b883"/>
-<rect x="484.1" y="334" width="81.2" height="8" fill="#3178c6"/>
-<rect x="564.8" y="334" width="3.5" height="8" fill="#844FBA"/>
+<rect x="28.0" y="334" width="319.5" height="8" fill="#3572A5"/>
+<rect x="347.0" y="334" width="138.2" height="8" fill="#41b883"/>
+<rect x="484.7" y="334" width="80.7" height="8" fill="#3178c6"/>
+<rect x="564.9" y="334" width="3.5" height="8" fill="#844FBA"/>
 <rect x="567.8" y="334" width="2.8" height="8" fill="#4b5563"/>
-<rect x="570.1" y="334" width="1.0" height="8" fill="#663399"/>
+<rect x="570.2" y="334" width="1.0" height="8" fill="#663399"/>
 <rect x="570.7" y="334" width="1.0" height="8" fill="#f1e05a"/>
 <rect x="571.2" y="334" width="0.9" height="8" fill="#384d54"/>
 <rect x="571.6" y="334" width="0.8" height="8" fill="#89e051"/>
